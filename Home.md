@@ -2,8 +2,8 @@ Welcome to the Maleta_Prototypo_me wiki!
 
 # Lab-on-a-Case Circuit
 
-[[/images/Maleta3.png|400px]]   [[/images/Maleta2.png|600px]]
-1
+[[/images/Maleta3.png|400px]]{:height="50%" width="50%"}   [[/images/Maleta2.png|600px]]
+
 
 We are biology. Life is fragile and we need to foster its continuity. In order to protect life, it is necessary to detect, track and identify different biological players: antibodies, genes, biomarkers, viruses, bacteria, pathogen microorganisms, etc. They can be located in the food we eat, in the environment we live in, or in contact with us. This area of biology is called microbiology.
 
